@@ -1,8 +1,10 @@
 const ButtonApp = (props) => {
-  const { texto, estilo } = props;
+  const { texto, estilo, enlace } = props;
 
   return (
-    <button
+    <a
+      href={enlace}
+      target="_blank"
       style={{
         borderRadius: "10px",
         padding: "5px 10px",
@@ -11,7 +13,7 @@ const ButtonApp = (props) => {
       className={`btn ${estilo}`}
     >
       {texto}
-    </button>
+    </a>
   );
 };
 

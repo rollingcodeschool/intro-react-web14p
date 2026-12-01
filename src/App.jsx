@@ -1,4 +1,5 @@
 import ButtonApp from "./components/ButtonApp";
+import CardUserApp from "./components/CardUserApp";
 import usuarios from "./data/users.json";
 const App = () => {
   //Código de javascript
@@ -31,20 +32,35 @@ const App = () => {
           marginTop: "10px",
         }}
       >
-        <ButtonApp texto="Google Page" estilo="btn-google" />
-        <ButtonApp texto="Ir a Rolling" estilo="btn-rolling" />
-        <ButtonApp texto="Ir a Youtube" estilo="btn-youtube" />
-
-        {/* <button
-          style={{
-            borderRadius: "10px",
-            padding: "5px 10px",
-            fontSize: "20px",
-          }}
-          className="btn btn-google"
-        >
-          Ir a Google
-        </button> */}
+        <ButtonApp
+          texto="Google Page"
+          estilo="btn-google"
+          enlace="https://google.com"
+        />
+        <ButtonApp
+          texto="Ir a Rolling"
+          estilo="btn-rolling"
+          enlace="https://web.rollingcodeschool.com"
+        />
+        <ButtonApp
+          texto="Ir a Youtube"
+          estilo="btn-youtube"
+          enlace="https://youtube.com"
+        />
+      </div>
+      <div
+        style={{
+          display: "flex",
+          flexWrap: "wrap",
+          justifyContent: "center",
+          marginTop: "30px",
+          gap: "10px",
+          marginBottom: "30px",
+        }}
+      >
+        {usuarios.map((usuario) => (
+          <CardUserApp usuario={usuario} key={usuario.id} />
+        ))}
       </div>
     </>
   );

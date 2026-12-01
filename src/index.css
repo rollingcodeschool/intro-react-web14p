@@ -178,3 +178,8 @@ code {
 .user-card__email:hover {
   color: var(--accent);
 }
+
+.parrafo-user {
+  font-size: 25px;
+  font-family: Arial, Helvetica, sans-serif;
+}
