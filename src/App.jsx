@@ -1,5 +1,6 @@
 import ButtonApp from "./components/ButtonApp";
 import CardUserApp from "./components/CardUserApp";
+import CounterApp from "./components/CounterApp";
 import usuarios from "./data/users.json";
 const App = () => {
   //Código de javascript
@@ -23,6 +24,9 @@ const App = () => {
           commodi. Quam itaque voluptate eius deserunt obcaecati tempore
           similique, non ut maxime quis?
         </p>
+      </div>
+      <div>
+        <CounterApp />
       </div>
       <div
         style={{

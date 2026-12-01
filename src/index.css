@@ -183,3 +183,7 @@ code {
   font-size: 25px;
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.btn-counter {
+  padding: 5px 10px;
+}
